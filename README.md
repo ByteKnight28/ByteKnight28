@@ -1,28 +1,18 @@
-# Hi there, I'm Shantanu Kharwar 👋
+# Hey, I'm Shantanu Kharwar 👋
 
-<a href="https://linkedin.com/in/your-linkedin-profile" target="_blank">
-  <img align="right" alt="Shantanu's LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://twitter.com/your-twitter-handle" target="_blank">
-  <img align="right" alt="Shantanu's Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-
-I'm a passionate developer and a blockchain enthusiast, constantly exploring the future of decentralized technologies. My current focus is on building robust and efficient backend systems using Rust, while also strengthening my foundational knowledge in Data Structures and Algorithms.
+A developer driven by two things: clean code and strong coffee. I'm fascinated by the potential of decentralized systems and spend most of my time exploring the intersection of **blockchain technology** and **high-performance backend engineering**.
 
 ---
+### 🔭 My Current Focus
 
-### 🌱 What I'm Currently Up To:
+Right now, my energy is channeled into a few key areas:
 
-* 🚀 **Exploring Rust:** Building high-performance, memory-safe backend servers.
-* 🔗 **Blockchain Development:** Diving deep into the principles of decentralized applications.
-* 🧠 **Learning DSA:** Sharpening my problem-solving skills for competitive programming and efficient coding.
-* 💻 Building cool projects with my existing tech stack.
+* 🚀 **Diving into Rust:** Building robust, memory-safe APIs and exploring its power for systems-level programming.  
+* ⛓️ **Exploring Blockchain:** Moving beyond the buzzwords to understand the core principles of DApps, smart contracts, and consensus algorithms.  
+* 💡 **Sharpening the Axe:** Solving complex problems with Data Structures & Algorithms to write more efficient and scalable code.  
 
 ---
-
 ### 🛠️ My Tech Stack
-
-Here are the languages and tools I'm proficient with:
 
 #### Languages:
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
@@ -38,21 +28,23 @@ Here are the languages and tools I'm proficient with:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
----
-
-### 📊 My GitHub Stats
-
-*(**Note**: Replace `Your-GitHub-Username` with your actual username for these stats to work!)*
-
-[![My Stats](https://github-readme-stats.vercel.app/api?username=Your-GitHub-Username&show_icons=true&theme=tokyonight&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Your-GitHub-Username&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+#### DevOps & Cloud:
+![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
+### 🌱 A Little More About Me
 
-### 📫 Let's Connect!
+* I believe the best solutions are often found away from the keyboard, usually on a long walk.  
+* My terminal is my sanctuary — Zsh, custom aliases, the works.  
+* I'm on a perpetual quest to find the **perfect dark mode theme**.  
+* My workflow is unapologetically fueled by an **unhealthy amount of espresso**. ☕  
 
-Feel free to reach out. I'm always open to discussing new projects, creative ideas, or opportunities in the blockchain space.
+---
+### 🤝 Let's Collaborate
 
--   **LinkedIn:** [your-linkedin-profile](https://linkedin.com/in/your-linkedin-profile)
--   **Email:** your.email@example.com
+I'm actively looking for collaborators on **open-source blockchain** or **Rust** projects. If you're building something exciting in this space or just want to bounce some ideas around, my inbox is always open.  
+
+* 💬 Connect with me on [**LinkedIn**](https://www.linkedin.com/in/shantanu-kharwar/)  
+* 📫 Or send me an old-fashioned [**Email**](mailto:shsuasud@gmail.com)  
