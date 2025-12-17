@@ -39,7 +39,7 @@ Right now, my energy is channeled into a few key areas:
 * I believe the best solutions are often found away from the keyboard, usually on a long walk.  
 * My terminal is my sanctuary — Zsh, custom aliases, the works.  
 * I'm on a perpetual quest to find the **perfect dark mode theme**.  
-* My workflow is unapologetically fueled by an **unhealthy amount of espresso**. ☕  
+* My workflow is unapologetically fueled by an **unhealthy amount of caffeine**. ☕  
 
 ---
 ### 🤝 Let's Collaborate
